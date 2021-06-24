@@ -2,7 +2,7 @@
 
 *  livro javascript o guia definitivo David Flanagan , parei na pág 49 
 
-## 🔍pesquisa
+## 🔍pesquisas
 
 * wikipédia
 
