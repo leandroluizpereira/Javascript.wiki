@@ -8,5 +8,5 @@
 
 ## 🏫 cursos
 
-* curso em video (cursando)
+* curso em video (concluido)
 * curso Alura (cursando)
