@@ -1,6 +1,6 @@
 ## 📚 Livros
 
-*  livro javascript o guia definitivo David Flanagan , parei na pág 70
+*  livro javascript o guia definitivo David Flanagan , parei na pág 80
 
 ## 🔍pesquisas
 
