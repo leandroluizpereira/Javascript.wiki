@@ -6,5 +6,5 @@
 }
 ```
 
-* Para criar shape com curvas site
+* Para criação de shape <br>
 [getwaves para criação de design com curvas ](https://getwaves.io/)
