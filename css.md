@@ -1,4 +1,4 @@
-* Deixar a tela como vidro embaçado 
+* Deixar a tela como vidro embaçado ,criar uma div tela em cima da imagem 
 
 ```css 
 .tela{
