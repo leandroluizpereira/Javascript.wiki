@@ -5,3 +5,6 @@
  backdrop-filter:blur(2px);
 }
 ```
+
+* Para criar shape com curvas site
+[getwaves para criação de design com curvas ](https://getwaves.io/)
