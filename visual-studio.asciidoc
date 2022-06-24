@@ -1,0 +1,3 @@
+para alterar todos os  caracteres com mesmo nome  ao mesmo tempo 
+
+CTR + F2
